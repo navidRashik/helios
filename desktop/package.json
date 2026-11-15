@@ -2,7 +2,7 @@
   "name": "helios-desktop",
   "version": "0.1.0",
   "private": true,
-  "description": "Helios desktop client — session sidebar and live terminal tabs",
+  "description": "Helios desktop client \u2014 session sidebar and live terminal tabs",
   "homepage": "https://github.com/kamrul1157024/helios",
   "author": {
     "name": "Md Kamrul Hassan",
