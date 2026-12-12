@@ -12,6 +12,7 @@ frontend/dist/
 
 # IDE
 .idea/
+.vscode/
 *.swp
 
 # OS
@@ -20,5 +21,3 @@ frontend/dist/
 # helios data
 .helios/
 mobile/android/app/helios-release.jks
-config.bat
-node_modules
