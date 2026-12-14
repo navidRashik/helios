@@ -19,7 +19,7 @@
     "dist": "node build.mjs && electron-builder --config electron-builder.yml"
   },
   "dependencies": {
-    "ws": "^8.18.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@codemirror/commands": "^6.10.4",
